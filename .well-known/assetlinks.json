@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.aminpipeline.library",
+    "sha256_cert_fingerprints": ["03:65:17:E7:BD:0A:77:DA:55:52:2D:12:27:9F:58:CA:AF:22:58:6B:5E:28:96:01:A0:AF:85:1E:75:1D:5F:66"]
+  }
+}]
